@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-11-16T17:05:11.834540+00:00",
+    "generated": "2026-11-23T19:02:24.484261+00:00",
     "source": "DG AGRI — Commission Européenne",
     "country": "France",
     "milk_unit": "EUR/100kg",
     "beef_unit": "EUR/100kg carcasse",
-    "milk_updated": "2026-11-16T17:05:11.834540+00:00",
-    "beef_updated": "2026-11-02T16:53:02.710573+00:00"
+    "milk_updated": "2026-11-23T19:02:24.484261+00:00",
+    "beef_updated": "2026-11-23T19:02:24.484261+00:00"
   },
   "milk": {
     "latest": {
@@ -161,28 +161,28 @@
     ]
   },
   "beef": {
-    "week_date": "29.10.2026",
+    "week_date": "20.11.2026",
     "prices": {
-      "jb_u2": 670.0,
-      "jb_u3": 644.0,
-      "jb_r2": 632.0,
-      "jb_r3": 624.0,
-      "jb_o2": 554.0,
-      "jb_o3": 547.0,
-      "boeuf_r3": 670.0,
-      "boeuf_o3": 582.0,
-      "vache_r3": 707.0,
-      "vache_r4": 701.0,
-      "vache_o2": 600.0,
-      "vache_o3": 558.0,
-      "vache_o4": 533.0,
-      "vache_p2": 494.0,
-      "vache_p3": 514.0,
-      "genisse_u3": 781.0,
-      "genisse_r2": 691.0,
-      "genisse_r3": 711.0,
-      "genisse_r4": 690.0,
-      "genisse_o3": 616.0
+      "jb_u2": 678.0,
+      "jb_u3": 650.0,
+      "jb_r2": 638.0,
+      "jb_r3": 631.0,
+      "jb_o2": 541.0,
+      "jb_o3": 536.0,
+      "boeuf_r3": 671.0,
+      "boeuf_o3": 547.0,
+      "vache_r3": 695.0,
+      "vache_r4": 694.0,
+      "vache_o2": 585.0,
+      "vache_o3": 535.0,
+      "vache_o4": 509.0,
+      "vache_p2": 467.0,
+      "vache_p3": 488.0,
+      "genisse_u3": 771.0,
+      "genisse_r2": 693.0,
+      "genisse_r3": 700.0,
+      "genisse_r4": 680.0,
+      "genisse_o3": 598.0
     }
   }
 }
