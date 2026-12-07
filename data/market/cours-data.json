@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated": "2026-11-30T20:00:06.784025+00:00",
+    "generated": "2026-12-07T20:35:08.642162+00:00",
     "source": "DG AGRI — Commission Européenne",
     "country": "France",
     "milk_unit": "EUR/100kg",
     "beef_unit": "EUR/100kg carcasse",
-    "milk_updated": "2026-11-30T20:00:06.784025+00:00",
-    "beef_updated": "2026-11-23T19:02:24.484261+00:00"
+    "milk_updated": "2026-12-07T20:35:08.642162+00:00",
+    "beef_updated": "2026-12-07T20:35:08.642162+00:00"
   },
   "milk": {
     "latest": {
       "period": "2026m11",
-      "price": 46.25
+      "price": 46.86
     },
     "prices": [
       {
@@ -148,41 +148,41 @@
       },
       {
         "period": "2026m09",
-        "price": 46.01
+        "price": 45.91
       },
       {
         "period": "2026m10",
-        "price": 46.25
+        "price": 47.24
       },
       {
         "period": "2026m11",
-        "price": 46.25
+        "price": 46.86
       }
     ]
   },
   "beef": {
-    "week_date": "20.11.2026",
+    "week_date": "03.12.2026",
     "prices": {
-      "jb_u2": 678.0,
-      "jb_u3": 650.0,
-      "jb_r2": 638.0,
-      "jb_r3": 631.0,
-      "jb_o2": 541.0,
-      "jb_o3": 536.0,
-      "boeuf_r3": 671.0,
-      "boeuf_o3": 547.0,
-      "vache_r3": 695.0,
-      "vache_r4": 694.0,
-      "vache_o2": 585.0,
-      "vache_o3": 535.0,
-      "vache_o4": 509.0,
-      "vache_p2": 467.0,
-      "vache_p3": 488.0,
-      "genisse_u3": 771.0,
-      "genisse_r2": 693.0,
-      "genisse_r3": 700.0,
-      "genisse_r4": 680.0,
-      "genisse_o3": 598.0
+      "jb_u2": 682.0,
+      "jb_u3": 656.0,
+      "jb_r2": 641.0,
+      "jb_r3": 633.0,
+      "jb_o2": 537.0,
+      "jb_o3": 533.0,
+      "boeuf_r3": 665.0,
+      "boeuf_o3": 543.0,
+      "vache_r3": 686.0,
+      "vache_r4": 671.0,
+      "vache_o2": 582.0,
+      "vache_o3": 520.0,
+      "vache_o4": 495.0,
+      "vache_p2": 449.0,
+      "vache_p3": 470.0,
+      "genisse_u3": 766.0,
+      "genisse_r2": 677.0,
+      "genisse_r3": 695.0,
+      "genisse_r4": 669.0,
+      "genisse_o3": 592.0
     }
   }
 }
